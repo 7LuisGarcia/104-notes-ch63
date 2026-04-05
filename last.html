@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Salon Registration</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        body {
+            font-family: arial;
+            margin: 20px;
+        }
+        .container {
+            display: flex;
+            gap: 20px;
+        }
+        #registration-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 300px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        #registration-form input, #registration-form select {
+            padding: 5px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        #registration-form button {
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        #pets-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        #pets-table th, #pets-table td {
+            border: 1px whitesmoke;
+            padding: 8px;
+            text-align: left;
+        }
+        #pets-table th {
+            background-color: white;
+        }
+        .delete-btn {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pet Salon Registration</h1>
+
+    <div class="container">
+        <!-- Registration Form -->
+        <div>
+            <h2>Register a New Pet</h2>
+            <form id="registration-form">
+                <label for="pet-name">Name:</label>
+                <input type="text" id="pet-name" required>
+
+                <label for="pet-service">Service:</label>
+                <input type="text" id="pet-service" required>
+
+                <label for="pet-species">Species:</label>
+                <input type="text" id="pet-species" required>
+
+                <label for="pet-breed">Breed:</label>
+                <input type="text" id="pet-breed" required>
+
+                
+                <label for="owner-name">Owner Name:</label>
+                <input type="text" id="owner-name" required>
+
+                <label for="owner-phone">Owner Phone:</label>
+                <input type="tel" id="owner-phone" required>
+
+                <button type="submit">Register Pet</button>
+            </form>
+        </div>
+
+        <!-- Display Table -->
+        <div>
+            <h2>Registered Pets</h2>
+            <table id="pets-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Service</th>
+                        <th>Species</th>
+                        <th>Breed</th>
+                        <th>Owner Name</th>
+                        <th>Owner Phone</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="pets-table-body">
+                    <!-- Pet data will be inserted here -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="container">
+    <label for="txtPayment">Payment Method:</label>
+    <select class="form-control" id="txtPayment">
+        <option value="" disabled selected>Select a method</option>
+        <option value="Card">Card</option>
+        <option value="Cash">Cash</option>
+        <option value="Zelle">Zelle</option>
+    </select>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+   
+    <script src="./last.js"></script>
+</body>
+</html>

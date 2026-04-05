@@ -1,0 +1,64 @@
+/* Global page styling */
+body {
+    background: #f4f6f9;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Form container */
+.product-form {
+    background: #ffffff;
+    border: 1px solid #e3e6ea;
+    max-width: 520px;
+    margin: auto;
+    border-radius: 10px;
+    transition: 0.25s ease;
+}
+
+.product-form:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+/* Labels */
+.form-label {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Inputs */
+.form-control,
+.form-select {
+    border-radius: 6px;
+    border: 1px solid #cfd4da;
+    padding: 10px;
+}
+
+/* Button */
+.btn-primary {
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* Product list container */
+.product-list {
+    border: 1px solid #e3e6ea;
+    min-height: 140px;
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+/* Product card (if you add cards later) */
+.product-card {
+    background: #ffffff;
+    border: 1px solid #e3e6ea;
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 10px;
+    transition: 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
